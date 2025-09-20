@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, inscale=1.0">
+    <title>undangan-wardani&anam</title>
+
+    <link rel="icon" type="image/x-icon" href="img/logo-icon/JAWA.png">
+     <!-- SweetAlert2 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Passions+Conflict&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet"> 
+
+    <!-- Bootstrap icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- animation css -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="bg-red-50 overflow-x-hidden" style="font-family: 'Open Sans', sans-serif;">
+
+    <div id="cover" style="background:url(img/bg/belakang\ 0.png) center center no-repeat; background-size: cover;" class="kosong z-30 fixed top-0 bottom-0 left-0 right-0 w-full h-screen py-28 px-2">
+        
+            <!-- 🌸 Tambahan ornamen bunga pojok -->
+    <img src="img/element/bungapojok-min.png" 
+         alt="bunga kiri atas" 
+         class="bunga-pojok kiri animate-goyang">
+
+    <img src="img/element/bungapojok2-min.png" 
+         alt="bunga kanan atas" 
+         class="bunga-pojok kanan animate-goyang">
+
+    <!-- 🌿 Tambahan ornamen bawah -->
+<img src="img/element/merak1-min.png" 
+     alt="merak pojok kiri bawah" 
+     class="bunga-bawah kiri animate-gerak-kiri">
+
+<img src="img/element/janur1-min.png" 
+     alt="janur pojok kanan bawah" 
+     class="bunga-bawah kanan animate-gerak-kanan">
+
+
+        <div class="hero mt-[-30px]">
+            <h4 class="text-center font-semibold text-[16px] sm:text-[25px]" style="color: black;">Hello You're Invited</h4>
+            <h1 class="text-center font-regular text-[60px] sm:text-[80px] md:text-[100px]" style="font-family: 'Passions Conflict', cursive; color: black;">A & A</h1>
+            <hr class="m-auto border-[2px] w-[16%]" style="border-color: black;">
+            <p class="text-center font-semibold pt-10" style="color: black;">26 September 2025</p>
+            <button class="btn-open block m-auto py-2 w-[250px] mt-4 text-center text-white bg-red-400 rounded-lg cursor-pointer" id="open"> Open Invitation </button>
+    </div>
+
+    </div>
+    
+    <!-- NAVABAR -->
+    
+    <nav class="nav fixed bottom-0 w-full px-[6px] h-[70px] bg-white flex items-center justify-center z-20">
+        <ul class="flex">
+            <li class="rumah m-auto">
+                <a href="#home" class="grid">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" fill="#475569" class="bi bi-house-heart-fill m-auto" viewBox="0 0 16 16">
+                        <path d="M7.293 1.5a1 1 0 0 1 1.414 0L11 3.793V2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v3.293l2.354 2.353a.5.5 0 0 1-.708.707L8 2.207 1.354 8.853a.5.5 0 1 1-.708-.707L7.293 1.5Z"/>
+                        <path d="m14 9.293-6-6-6 6V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V9.293Zm-6-.811c1.664-1.673 5.825 1.254 0 5.018-5.825-3.764-1.664-6.691 0-5.018Z"/>
+                    </svg>
+                    <span class="nav-title font-bold text-slate-600 text-center">Home</span>
+                </a>
+            </li>
+            <li class="pasangan m-auto">
+                <a href="#couple" class="grid">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#475569" class="bi bi-heart-fill m-auto" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M8 1.314C12.438-3.248 23.534 4.735 8 15-7.534 4.736 3.562-3.248 8 1.314z"/>
+                    </svg>
+                    <span class="nav-title font-bold text-slate-600 text-center">Couple</span>
+                </a>
+            </li>
+            <li class="acara m-auto">
+                <a href="#event" class="grid">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#475569" class="bi bi-calendar2-check-fill m-auto" viewBox="0 0 16 16">
+                        <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5zm9.954 3H2.545c-.3 0-.545.224-.545.5v1c0 .276.244.5.545.5h10.91c.3 0 .545-.224.545-.5v-1c0-.276-.244-.5-.546-.5zm-2.6 5.854a.5.5 0 0 0-.708-.708L7.5 10.793 6.354 9.646a.5.5 0 1 0-.708.708l1.5 1.5a.5.5 0 0 0 .708 0l3-3z"/>
+                    </svg>
+                    <span class="nav-title font-bold text-slate-600 text-center">Event</span>
+                </a>
+            </li>
+            <li class="galeri m-auto">
+                <a href="#gallery" class="grid">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#475569" class="bi bi-image-fill m-auto" viewBox="0 0 16 16">
+                        <path d="M.002 3a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-12a2 2 0 0 1-2-2V3zm1 9v1a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5l-3.777-1.947a.5.5 0 0 0-.577.093l-3.71 3.71-2.66-1.772a.5.5 0 0 0-.63.062L1.002 12zm5-6.5a1.5 1.5 0 1 0-3 0 1.5 1.5 0 0 0 3 0z"/>
+                      </svg>
+                    <span class="nav-title font-bold text-slate-600 text-center">Gallery</span>
+                </a>
+            </li>
+            <li class="tamu m-auto">
+                <a href="#guestbook" class="grid">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#475569" class="bi bi-chat-left-dots-fill m-auto" viewBox="0 0 16 16">
+                        <path d="M0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4.414a1 1 0 0 0-.707.293L.854 15.146A.5.5 0 0 1 0 14.793V2zm5 4a1 1 0 1 0-2 0 1 1 0 0 0 2 0zm4 0a1 1 0 1 0-2 0 1 1 0 0 0 2 0zm3 1a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/>
+                    </svg>
+                    <span class="nav-title font-bold text-slate-600  text-center">Guestbook</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+    
+    <!-- HOME -->
+
+    <section id="home" style="background:url(img/bg/pengantin.jpg) center 30% no-repeat; background-size: cover;" class="relative w-full min-h-screen pt-44 sm:pt-28">
+<!-- 🌸 Ornamen pojok atas HOME -->
+    <img src="img/element/home-pojok-kiri.png" 
+         alt="ornamen kiri" 
+         class="home-pojok kiri animate-goyang">
+         
+    <img src="img/element/home-pojok-kanan.png" 
+         alt="ornamen kanan" 
+         class="home-pojok kanan animate-goyang">
+        
+        <div class="hero">
+            <h4 class="text-white text-center font-semibold text-[16px] sm:text-[25px]">The Wedding Of</h4>
+            <h1 class="text-white align-center text-center font-regular text-[60px] sm:text-[80px] md:text-[100px]" style="font-family: 'Passions Conflict', cursive;">Wardani & Anam</span></h1>
+            <hr class="m-auto border-[2px] border-[#fff] w-[16%]">
+            <p class="text-center text-white font-semibold pt-10">26 September 2025</p>
+        </div>
+        <svg class="waves1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+            <defs><path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" /></defs>
+            <g class="parallax">
+                <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(254,242,242,0.7" />
+                <use xlink:href="#gentle-wave" x="48" y="3" class="fill-red-100 opacity-[90%]" />
+                <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(254,242,242,0.3)" />
+                <use xlink:href="#gentle-wave" x="48" y="7" class="fill-red-50" />
+            </g>
+        </svg>
+    </section>
+
+    <!-- COUPLE -->
+    <section id="couple" style="background:url(img/bg/bg0.png) center center no-repeat; background-size: cover;" class="couple z-10 pb-48 overflow-x-hidden">
+
+        <div id="couple" class="h-[1800px] sm:h-[900px]">
+            <img src="img/element/flower2.png" alt="" class="sm:w-[300px] w-[80%] pt-[50px] flower m-auto">
+
+            <h1 class="title text-[35px] text-center mt-[-5px]" style="font-family: 'Passions Conflict', cursive;">Assalamu’alaikum Warahmatullahi Wabarakatuh</h1>
+
+            <br>
+
+            <div class="opening w-[80%] m-auto">
+    
+
+                <br>
+
+                <p class="mt-[10px] text-gray-800 text-center text-[15px]">Maha suci Allah SWT yang telah menciptakan makhluk-Nya berpasang-pasangan.</p>
+                <p class="mt-[10px] text-gray-800 text-center text-[15px]">Ya Allah, perkenankanlah kami merangkai kasih sayang yang Kau ciptakan di antara putra-putri kami:</p>
+            </div>
+            
+            <!-- PROFILES 1 -->
+            <div class="profiles flex mt-[70px] invisible sm:visible">
+                <div class="profile1 m-auto mr-10">
+                    
+                    <img src="img/profile/anam1.jpg"
+                        alt=""
+                        class="w-[170px] rounded-full border-[4px] border-red-200 ml-32">
+
+                          <!-- 🌥️ Tambah awan
+        <img src="img/element/awan.png" 
+             alt="awan kiri" 
+             class="awan kiri animate-awan"> -->
+
+                    <h2 class="mt-[20px] mb-[20px] text-gray-600 text-[70px] text-center" style="font-family: 'Passions Conflict', cursive;">Anam</h2>
+                    <p  class="text-center font-bold text-lg text-stone-800">Zuhrul Anam</p>
+                    <p class="text-center text-sm text-gray-800">Anak Keenam Dari
+                        <br>
+                        <b>Bapak Ahmad Mubarok (Alm) & Ibu Mursidah (Almh)</b>
+                    </p>
+                    <br>
+                    <p class="text-center text-sm text-gray-800">Desa Baleraksa, Karang Randu RT 001 RW 006, Kec. Karangmoncol</p>
+                </div>
+                <div class="profile2 m-auto hidden sm:block">
+                    <img src="img/profile/dani.jpg"
+                        alt=""
+                        class="w-[170px] rounded-full border-[4px] border-red-200 ml-32">
+                    <h2 class="mt-[20px] mb-[20px] text-gray-600 text-[70px] text-center" style="font-family: 'Passions Conflict', cursive;">Wardani</h2>
+                    <p  class="text-center font-bold text-lg text-stone-800">Ari Wardani</p>
+                    <p class="text-center text-sm text-gray-800">Anak Pertama Dari
+                        <br>
+                        <b></b>Bapak Kustolah (Alm) & Ibu Darsiyah</b>
+                    </p>
+                    <br>
+                    <p class="text-center text-sm text-gray-800">Desa Baleraksa, Karang Wringin RT 002 RW 002, Kec. Karangmoncol</p>
+                </div>
+            </div>
+
+            <div class="dan m-auto text-center mt-[-375px] font-bold text-[80px] text-stone-800 invisible sm:visible">&</div>
+
+            <!-- PROFILES 2 -->
+           <div class="profiles2 grid mt-[-200px] visible sm:invisible">
+
+    <!-- Profile Anam -->
+    <div class="profile-1 relative m-auto text-center">
+        <!-- Awan Anam -->
+        <img src="img/element/awan.png"
+             alt="Awan Anam"
+             class="absolute top-0 left-0 -translate-x-1/2 w-50 max-w-[80%] ">
+
+        <img src="img/element/awan.png"
+             alt="Awan Anam"
+             class="absolute top-8 right-0  w-50 max-w-[80%] animate-sway top-[100px]" 
+             style="right:-100px;">
+             
+
+        <img src="img/profile/anam1.jpg"
+             alt="Anam"
+             class="w-[80%] m-auto rounded-full border-[4px] border-red-200">
+        <h2 style="font-family: 'Passions Conflict', cursive; font-size: 70px; margin: 20px 0; color: #4b5563; font-weight: 900;">
+  Anam
+</h2>
+
+<p style="text-align: center; font-size: 1.125rem; color: #1f2937; font-weight: 900;">
+  Zuhrul Anam
+</p>
+
+<p style="text-align: center; font-size: 0.875rem; color: #1f2937; font-weight: 700;">
+  Anak Keenam Dari<br> <b>Bapak Ahmad Mubarok (Alm) & Ibu Mursidah (Almh)</b>
+</p>
+
+<p style="text-align: center; font-size: 0.875rem; color: #1f2937; font-weight: 700;">
+  Desa Baleraksa, Karang Randu RT 001 RW 006, Kec. Karangmoncol
+</p>
+
+
+    </div>
+
+    <!-- Tanda & -->
+    <div class="dan2 m-auto text-center mt-[50px] font-bold text-[80px] text-stone-800 visible sm:invisible">&</div>
+
+    <!-- Profile Wardani -->
+    <div class="profile-2 relative m-auto mt-[50px] text-center">
+        <!-- Awan Wardani -->
+        <img src="img/element/awan.png"
+             alt="Awan Wardani"
+             class="absolute top-0 left-0 -translate-x-1/2 w-50 max-w-[80%]">
+        
+          <img src="img/element/awan.png"
+             alt="Awan Anam"
+             class="absolute top-8 right-0  w-50 max-w-[80%] animate-sway top-[100px]" 
+             style="right:-100px;">
+
+        <img src="img/profile/dani.jpg"
+             alt="Wardani"
+             class="w-[80%] m-auto rounded-full border-[4px] border-red-200">
+        <h2 style="font-family: 'Passions Conflict', cursive; font-size: 70px; margin: 20px 0; color: #4b5563; font-weight: 900;">
+  Wardani
+</h2>
+
+<p style="text-align: center; font-size: 1.125rem; color: #1f2937; font-weight: 900;">
+  Ari Wardani
+</p>
+
+<p style="text-align: center; font-size: 0.875rem; color: #1f2937; font-weight: 700;">
+  Anak Pertama Dari<br> <b>Bapak Kustolah (Alm) & Ibu Darsiyah</b>
+</p>
+
+<p style="text-align: center; font-size: 0.875rem; color: #1f2937; font-weight: 700;">
+  Desa Baleraksa, Karang Wringin RT 002 RW 002, Kec. Karangmoncol
+</p>
+
+    </div>
+
+</div>
+
+        </div>
+    </section>
+
+    <!-- EVENT -->
+    
+    <section id="event" style="background:url(img/bg/pengantin.jpg) center center no-repeat; background-size: cover; filter: contrast(1);" class="w-[100%] h-screen pb-10 overflow-x-hidden">
+
+        <div class="kosong2"></div>
+
+        <img src="img/element/flower2.png" alt="" class="sm:w-[300px] w-[80%] pt-[50px] flower2 m-auto">
+        <h1 class="title2 text-[50px] text-center mt-[-5px]" style="font-family: 'Passions Conflict', cursive;">Save The Date</h1>
+
+       <div class="acara flex flex-col sm:flex-row gap-7 justify-center items-center px-5">
+             <div class="card1 bg-red-50 h-[300px] rounded-lg shadow-lg w-full sm:w-[400px]">
+                <h2 class="text-[50px] text-center mt-5" style="font-family: 'Passions Conflict', cursive;">Akad Nikah</h2>
+                <hr class="border-[2px] border-slate-900 ml-[48%] w-[10%]">
+                <div class="schedule flex">
+                    <p class="bln text-slate-800 m-auto mt-8 text-center">September<br>2025</p>
+                    <hr class="line1 mt-8 h-[50px] m-auto border-[1px] border-slate-800">
+                    <h4 class="tgl m-auto mt-4"><b class="m-auto flex justify-center text-[35px]">26</b><p class="text-slate-800 ">Jum'at</p></h4>
+                    <hr class="line2 mt-8 h-[50px] m-auto border-[1px] border-slate-800">
+                    <p class="tmpt text-slate-800 m-auto mt-8 m-auto text-center">Rumah<br>Mempelai wanita</p>
+                </div>
+                <p class="text-slate-800 text-center italic mt-5">13:00 - Selesai <br>Desa Baleraksa, Karang Wringin RT 002 RW 002, Kec. Karangmoncol</p>
+            </div>
+               <div class="card2 bg-red-50 h-[300px] rounded-lg shadow-lg w-full sm:w-[400px]">
+                <h2 class="text-[50px] text-center mt-5" style="font-family: 'Passions Conflict', cursive;">Tasyakuran</h2>
+                <hr class="border-[2px] border-slate-900 ml-[48%] w-[10%]">
+                <div class="schedule flex">
+                    <p class="bln text-slate-800 m-auto mt-8 text-center">September<br>2025</p>
+                    <hr class="line1 mt-8 h-[50px] m-auto border-[1px] border-slate-800">
+                    <h4 class="tgl m-auto mt-4"><b class="m-auto flex justify-center text-[20px]">24-25</b><p class="text-slate-800 "></p>Rabu,kamis</h4>
+                    <hr class="line2 mt-8 h-[50px] m-auto border-[1px] border-slate-800">
+                    <p class="tmpt text-slate-800 m-auto mt-8 m-auto text-center">Rumah<br>Mempelai wanita</p>
+                </div>
+                <p class="text-slate-800 text-center italic mt-5">08:00- 22:00 <br>Desa Baleraksa, Karang Wringin RT 002 RW 002, Kec. Karangmoncol</p>
+            </div>
+        </div>
+        
+         <!-- WAVES ditempel ke bawah -->
+    <svg class="waves absolute bottom-0 left-0 w-full"
+         xmlns="http://www.w3.org/2000/svg"
+         viewBox="0 24 150 28"
+         preserveAspectRatio="none"
+         shape-rendering="auto">
+        <defs>
+            <path id="gentle-wave"
+                  d="M-160 44c30 0 58-18 88-18s58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+        </defs>
+        <g class="parallax">
+            <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(254,242,242,0.7)" />
+            <use xlink:href="#gentle-wave" x="48" y="3" class="fill-red-100 opacity-[90%]" />
+            <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(254,242,242,0.3)" />
+            <use xlink:href="#gentle-wave" x="48" y="7" fill="#fef2f2" />
+        </g>
+    </svg>
+    </section>
+
+    
+    <!-- GALLERY -->
+    <section id="gallery">
+        <div class="photo h-[100%]">
+            <img src="img/element/flower2.png" alt="" class="sm:w-[300px] w-[80%] pt-[50px] flower3 m-auto">
+            <h1 class="title3 text-[50px] text-center mt-[-5px]" style="font-family: 'Passions Conflict', cursive;">Our Gallery</h1>
+            
+            <div class="z-50 full-img w-[100%] h-[100vh] fixed top-0 left-0 items-center justify-center" style="background-color: rgba(255, 255, 255, 0.6); display: none;" id="fullImgBox">
+                <img src="img/gallery/img1.jpg" alt="" class="w-[90%] max-w-[500px]" id="fullImg">
+                <span class="absolute top-[25%] ml-[85%] text-[30px] cursor-pointer" onclick="closeFullImg()">X</span>
+            </div>
+
+          <div class="gallery w-[80%] mt-[100px] m-auto mb-[50px] grid md:grid-cols-2 lg:grid-cols-3 gap-[13px]">
+    <img src="img/gallery/galeri 1.jpg" 
+         alt="" 
+         class="w-full aspect-[4/3] object-cover rounded-[5px] cursor-pointer" 
+         onclick="openFullImg(this.src)">
+    <img src="img/gallery/galeri 2.jpg" 
+         alt="" 
+         class="w-full aspect-[4/3] object-cover rounded-[5px] cursor-pointer" 
+         onclick="openFullImg(this.src)">
+    <img src="img/gallery/galeri 3.jpg" 
+         alt="" 
+         class="w-full aspect-[4/3] object-cover rounded-[5px] cursor-pointer" 
+         onclick="openFullImg(this.src)">
+    <img src="img/gallery/galeri 4.jpg" 
+         alt="" 
+         class="w-full aspect-[4/3] object-cover rounded-[5px] cursor-pointer" 
+         onclick="openFullImg(this.src)">
+</div>
+
+        </div>
+        
+        <div class="h-[100%] pt-10" style="background-image: url(img/gallery/galeri\ 2.jpg); background-attachment: fixed; background-size: cover; background-repeat: no-repeat; background-position: 0 -100px;">
+
+            <div class="kosong3"></div>
+
+            <div class="m-auto w-[95%] align-center bg-white/[.7] rounded-[5px] p-2 z-10">
+                <p class="text-center text-gray-900 text-[15px] p-6">"Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir."</p>
+                <h2 class="font-semibold text-center text-[24px] text-slate-900">QS. Ar-Rum : 21</h2>
+            </div>
+            
+            <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+                <defs><path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" /></defs>
+                <g class="parallax">
+                    <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(254,242,242,0.7" />
+                    <use xlink:href="#gentle-wave" x="48" y="3" class="fill-red-100 opacity-[90%]" />
+                    <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(254,242,242,0.3)" />
+                    <use xlink:href="#gentle-wave" x="48" y="7" fill="#fef2f2" />
+                </g>
+            </svg>
+        </div>
+        <div class="count-down" style="background-image: url('img/gallery/galeri\ 1.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 800px;
+    margin: auto;">
+            <img src="img/element/flower2.png" alt="" class="sm:w-[300px] w-[80%] pt-[50px] flower4 m-auto">
+            <h1 class="title4 text-[50px] text-center mt-[-5px]" style="font-family: 'Passions Conflict', cursive;">Countdown</h1>
+
+            <div class="circles grid grid-cols-2 sm:grid-cols-4 m-auto mt-[30px]">
+                <div class="circle m-auto mb-10 bg-[#faebd7] w-[108px] h-[108px] rounded-full border-[1px] border-orange-200">
+                    <h1 id="days" class="text-center text-[30px] mt-7">00</h1>
+                    <p class="bg-stone-400 text-center rounded-[5px] text-white">Hari</p>
+                </div>
+                <div class="circle m-auto mb-10 bg-[#faebd7] w-[108px] h-[108px] rounded-full border-[1px] border-orange-200">
+                    <h1 id="hours" class="text-center text-[30px] mt-7">00</h1>
+                    <p class="bg-stone-400 text-center rounded-[5px] text-white">Jam</p>
+                </div>
+                <div class="circle m-auto mb-10 bg-[#faebd7] w-[108px] h-[108px] rounded-full border-[1px] border-orange-200">
+                    <h1 id="minutes" class="text-center text-[30px] mt-7">00</h1>
+                    <p class="bg-stone-400 text-center rounded-[5px] text-white">Menit</p>
+                </div>
+                <div class="circle m-auto mb-10 bg-[#faebd7] w-[108px] h-[108px] rounded-full border-[1px] border-orange-200">
+                    <h1 id="seconds" class="text-center text-[30px] mt-7">00</h1>
+                    <p class="bg-stone-400 text-center rounded-[5px] text-white">Detik</p>
+                </div>
+            </div>
+        </section>
+
+            <!-- Bagian Google Maps -->
+<section id="map" style="padding: 20px;">
+    <h2 class="title6 text-[50px] text-center mt-[-5px]" style="font-family: 'Passions Conflict', cursive;">Lokasi Akad Nikah</h2>
+    <div class="map-container" style="position: relative; overflow: hidden; height: 450px; width: 100%;">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!4v1758299488905!6m8!1m7!1sDSaNCeENiG6QgZjqmbkuUw!2m2!1d-7.301376038298372!2d109.4629599339662!3f286.14028301112404!4f-22.64867379204692!5f0.7820865974627469"
+
+            width="100%" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <div class="text-center mt-4">
+        <a href="https://maps.app.goo.gl/RzChAmkywEX4cFfj9" target="_blank">
+            <button class="py-2 px-4 bg-red-500 text-white rounded-lg">Buka di Google Maps</button>
+        </a>
+    </div>
+</section>
+    
+<!-- LOVE GIFT -->
+<section id="love-gift" class="m-auto h-[400px] bg-[#fef2f2] text-gray-800 p-8 rounded-lg">
+    <h1 class="text-center text-[40px] mb-4" style="font-family: 'Passions Conflict', cursive;">Love Gift</h1>
+    <p class="text-center mb-6">Dengan hormat, bagi Anda yang ingin memberikan tanda kasih kepada kami, dapat melalui:</p>
+
+    <div class="rekening-item bg-white p-4 rounded-lg mb-4 flex justify-between items-center shadow">
+        <div class="flex items-center">
+            <img src="img/logo-icon/logobri.png" alt="BCA" class="w-[80px] inline-block mb-2 mr-2">
+            <div class="text-left">
+                <span class="font-bold">BRI</span>
+                <p class="text-sm">No Rek: <span id="bca-account">3723 0103 5682 535</span></p>
+                <p class="text-sm">(Ari Wardani)</p>
+            </div>
+        </div>
+        <button class="copy-btn bg-red-500 text-white rounded px-4 py-2" onclick="copyToClipboard('372301035682535')">Salin</button>
+    </div>
+</section>
+
+    <!-- GUESTBOOK -->
+    <section id="guestbook" class="m-auto h-[900px]">
+        <img src="img/element/flower2.png" alt="" class="sm:w-[300px] w-[80%] pt-[50px] flower5 m-auto">
+        <h1 class="title5 text-[50px] text-center mt-[-5px]" style="font-family: 'Passions Conflict', cursive;">GuestBooks</h1>
+
+        <div id="comment-section">
+            <h2>Ucapan & Doa</h2>
+            <form id="comment-form">
+                <input type="text" id="name" placeholder="Masukkan Nama" required />
+                <textarea id="comment" placeholder="Tulis Ucapan dan Doa" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+            <div id="comments-list"></div>
+        </div>
+        <!-- <div class="book m-auto bg-white w-[95%] sm:w-[75%] md:w-[70%] lg:w-[50%] xl:w-[47%] h-[58%] rounded-2xl border-[1.5px] border-red-400 overflow-auto">
+            <div class="flex ml-[30px] mt-[40px]">
+                <div class="profile bg-[#ff7070] w-[50px] h-[50px] text-white flex items-center justify-center rounded-full text-[25px]">SM</div>
+                <h4 class="ml-[15px] mt-[-2px] text-gray-600 font-semibold">Shinta Maharani <br><p class="text-[11px]">02 December 2022 16:00</p></h4>
+            </div>
+            <p class="px-10 m-auto pt-5 text-[14px] md:text-[15px] lg:text-[16px]">Mibujuh Na 🌹</p>
+            <hr class="m-auto mt-4 border-[#ff7070] w-[95%]">
+
+            <div class="flex ml-[30px] mt-4">
+                <div class="profile bg-[#ff7070] w-[50px] h-[50px] text-white flex items-center justify-center rounded-full text-[25px]">UB</div>
+                <h4 class="ml-[15px] mt-[-2px] text-gray-600 font-semibold">Ujang Bungsu <br><p class="text-[11px]">01 December 2022 13:00</p></h4>
+            </div>
+            <p class="px-10 m-auto pt-5 text-[14px] md:text-[15px] lg:text-[16px]">Selamat menua bersama 💐</p>
+            <hr class="m-auto mt-4 border-[#ff7070] w-[95%]">
+
+            <div class="flex ml-[30px] mt-4">
+                <div class="profile bg-[#ff7070] w-[50px] h-[50px] text-white flex items-center justify-center rounded-full text-[25px]">KC</div>
+                <h4 class="ml-[15px] mt-[-2px] text-gray-600 font-semibold">Keluarga Cemara <br><p class="text-[11px]">05 November 2022 11:00</p></h4>
+            </div>
+            <p class="px-10 m-auto pt-5 text-[14px] md:text-[15px] lg:text-[16px]">Barakallah semoga lancar sampai hari H dan menjadi kelyarga yg SaMaWa.. 🤲</p>
+            <hr class="m-auto mt-4 border-[#ff7070] w-[95%]">
+
+            <div class="flex ml-[30px] mt-4">
+                <div class="profile bg-[#ff7070] w-[50px] h-[50px] text-white flex items-center justify-center rounded-full text-[25px]">IS</div>
+                <h4 class="ml-[15px] mt-[-2px] text-gray-600 font-semibold">Ilham Samsudin <br><p class="text-[11px]">09 November 2022 16:00</p></h4>
+            </div>
+            <p class="px-10 m-auto pt-5 text-[14px] md:text-[15px] lg:text-[16px]">Happy wedding 🎉</p>
+            <hr class="m-auto mt-4 border-[#ff7070] w-[95%]">
+
+            <div class="flex ml-[30px] mt-4">
+                <div class="profile bg-[#ff7070] w-[50px] h-[50px] text-white flex items-center justify-center rounded-full text-[25px]">SH</div>
+                <h4 class="ml-[15px] mt-[-2px] text-gray-600 font-semibold">Saudara Hansen <br><p class="text-[11px]">10 November 2022 09:00</p></h4>
+            </div>
+            <p class="px-10 m-auto pt-5 text-[14px] md:text-[15px] lg:text-[16px]">Selamat atas pernikahannya..</p>
+            <hr class="m-auto mt-4 border-[#ff7070] w-[95%]">
+
+            <div class="flex ml-[30px] mt-4">
+                <div class="profile bg-[#ff7070] w-[50px] h-[50px] text-white flex items-center justify-center rounded-full text-[25px]">IR</div>
+                <h4 class="ml-[15px] mt-[-2px] text-gray-600 font-semibold">Idgitaf Ramadhan <br><p class="text-[11px]">10 November 2022 11:00</p></h4>
+            </div>
+            <p class="px-10 m-auto pt-5 text-[14px] md:text-[15px] lg:text-[16px]">asdads</p>
+            <hr class="m-auto mt-4 border-[#ff7070] w-[95%]">
+
+            <div class="flex ml-[30px] mt-4">
+                <div class="profile bg-[#ff7070] w-[50px] h-[50px] text-white flex items-center justify-center rounded-full text-[25px]">IR</div>
+                <h4 class="ml-[15px] mt-[-2px] text-gray-600 font-semibold">Idgitaf Ramadhan <br><p class="text-[11px]">10 November 2022 11:01</p></h4>
+            </div>
+            <p class="px-10 m-auto pt-5 text-[14px] md:text-[15px] lg:text-[16px]">Selamat ya 👏</p>
+            <hr class="m-auto mt-4 border-[#ff7070] w-[95%]">
+
+            <div class="flex ml-[30px] mt-4">
+                <div class="profile bg-[#ff7070] w-[50px] h-[50px] text-white flex items-center justify-center rounded-full text-[25px]">KK</div>
+                <h4 class="ml-[15px] mt-[-2px] text-gray-600 font-semibold">Keluarga Kridzi & Co <br><p class="text-[11px]">09 November 2022 11:01</p></h4>
+            </div>
+            <p class="px-10 m-auto pt-5 text-[14px] md:text-[15px] lg:text-[16px]">Selamat ya atas pernikahannya, sakinah mawaddah warohmah. 🎉🎂🙏</p>
+            <hr class="m-auto mt-4 border-[#ff7070] w-[95%]">
+
+            <div class="flex ml-[30px] mt-4">
+                <div class="profile bg-[#ff7070] w-[50px] h-[50px] text-white flex items-center justify-center rounded-full text-[25px]">RSJ</div>
+                <h4 class="ml-[15px] mt-[-2px] text-gray-600 font-semibold">Rehan Syulit Jir (RSJ)<br><p class="text-[11px]">05 October 2022 17:00</p></h4>
+            </div>
+            <p class="px-10 m-auto pt-5 text-[14px] md:text-[15px] lg:text-[16px]">Begitu Syulit lupakan rehan, apalagi rehan baik....</p>
+            <hr class="m-auto mt-4 border-[#ff7070] w-[95%]">
+
+            <div class="flex ml-[30px] mt-4">
+                <div class="profile bg-[#ff7070] w-[50px] h-[50px] text-white flex items-center justify-center rounded-full text-[25px]">HM</div>
+                <h4 class="ml-[15px] mt-[-2px] text-gray-600 font-semibold">Hikmal Maulana <br><p class="text-[11px]">05 October 2022 16:00</p></h4>
+            </div>
+            <p class="px-10 m-auto pt-5 text-[14px] md:text-[15px] lg:text-[16px]">Titip Salam Buat Bang Galih, jangan lupa titik koma💻</p>
+            <hr class="m-auto mt-4 border-[#ff7070] w-[95%]">
+        </div> -->
+    </section>
+
+    <footer class="bg-[#faebd7] w-full h-[200px] relative bottom-0">
+        <div class="footer pt-[50px]">
+            <a href="https://www.instagram.com/lwnia_izty/profilecard/?igsh=MWpmcjd6M3Y2NHJ0cQ==" class="flex justify-center" target="_blank">
+                <p class="ml-2 font-semibold text-[15px] text-gray-900">Instagram @lwnia_izty</p>
+            </a>
+            <p class="m-auto text-center mt-2 text-xs text-gray-700">Ⓒ By Nia Ⓒ </p>
+        </div>
+    </footer>
+
+   <div class="audio-player fixed bottom-[70px] sm:bottom-[90px] right-[-160px] sm:right-[-150px] z-20">
+  <audio id="bg-music" autoplay loop src="mp3/Iframe Niken Salindry - Lamunan.mp3"></audio>
+  <div class="controls m-auto">
+    <button id="player-btn" class="player-button" onclick="toggleAudio()">
+      <!-- Icon default (Pause) -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="#3D3132">
+        <path fill-rule="evenodd"
+          d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zM7 8a1 1 0 012 0v4a1 1 0 11-2 0V8zm5-1a1 1 0 00-1 1v4a1 1 0 102 0V8a1 1 0 00-1-1z"
+          clip-rule="evenodd" />
+      </svg>
+    </button>
+  </div>
+</div>
+
+</div>
+
+    </div>
+  
+    <script src="query-3.6.1.min.js"></script>
+    <script src="script.js"></script>
+    <script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-app.js";
+  import { getDatabase, ref, push, onValue } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-database.js";
+
+  // Config Firebase (punyamu)
+  const firebaseConfig = {
+    apiKey: "AIzaSyBp_mUqNzNvalSqWebWApnFlelzWNoeJS0",
+    authDomain: "undangan-1c067.firebaseapp.com",
+    databaseURL: "https://undangan-1c067-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "undangan-1c067",
+    storageBucket: "undangan-1c067.firebasestorage.app",
+    messagingSenderId: "695814852911",
+    appId: "1:695814852911:web:dccb8ab0c567f28ac2d1da",
+    measurementId: "G-5FJT2NF9Q3"
+  };
+
+  // Init Firebase
+  const app = initializeApp(firebaseConfig);
+  const db = getDatabase(app);
+
+  // Form submit → simpan ke DB
+  const form = document.getElementById("comment-form");
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const name = document.getElementById("name").value;
+    const comment = document.getElementById("comment").value;
+
+    push(ref(db, "guestbook"), {
+      name: name,
+      message: comment,
+      timestamp: Date.now()
+    });
+
+    form.reset();
+  });
+
+  // Ambil data realtime → tampilkan
+  const commentsList = document.getElementById("comments-list");
+  onValue(ref(db, "guestbook"), (snapshot) => {
+    const messages = snapshot.val();
+    commentsList.innerHTML = "";
+
+    if (messages) {
+      // Urutkan biar terbaru di atas
+      const sorted = Object.entries(messages).sort(
+        (a, b) => b[1].timestamp - a[1].timestamp
+      );
+
+      sorted.forEach(([id, data]) => {
+        const msgDiv = document.createElement("div");
+        msgDiv.classList.add("guest-message");
+        msgDiv.innerHTML = `
+          <h4 class="font-bold">${data.name}</h4>
+          <p>${data.message}</p>
+        `;
+        commentsList.appendChild(msgDiv);
+      });
+    }
+  });
+</script>
+    <!-- SweetAlert2 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>
